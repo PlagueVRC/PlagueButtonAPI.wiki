@@ -13,8 +13,10 @@ To Create A SubMenu, Use:
 ButtonAPI.MakeEmptyPage("SubMenuInternalNameHere", "An Optional Title For Your SubMenu That Will Be Above The QuickMenu Here", "An Optional ToolTip For When You Hover Over The Title Of The SubMenu", Color.magenta/*An Optional OnColour For The Title If You're Making It A Toggle, You Can Pass Null Otherwise*/, Color.white/*An Optional OffColour Here, This Sets The Standard Colour Of The Title, And The OnColour If Being Made A Toggle, If Either This Or OnColour Are Defined, It Will Use That Colour By Default If It Is Available, If Both Are Null, It Will Use Color.white.*/, delegate (bool a)
 {
     //Optional OnClick For The Title Here
-}); // Add .transform To The End Of That Code To Use It As The Parent For Your Buttons, Tip: If A SubMenu With The Same InternalName Was Already Created Before, This Will Simply Return It And Not Make A New Page.
-```
+});```
+Tip: Add .transform To The End Of That Code To Use It As The Parent For Your Buttons.
+Context: If A SubMenu With The Same InternalName Was Already Created Before, This Will Simply Return It And Not Make A New Page.
+
 
 To Enter A SubMenu; Such As In Your Button's OnClick, Use:
 
